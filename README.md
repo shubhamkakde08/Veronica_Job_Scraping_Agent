@@ -83,14 +83,5 @@ Logs job application in Google Sheets
 
 ---
 
-If you want, next step I’d strongly suggest (and I’ll push you here a bit):
-
-👉 Turn this into a **real GitHub project with:**
-- workflow JSON file  
-- screenshots  
-- demo GIF  
-
-Right now it’s good — but not “hire-worthy” yet. I can help you upgrade it to that level.
-
 Author
 Shubham Kakde
